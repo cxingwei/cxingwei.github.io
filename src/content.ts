@@ -18,8 +18,7 @@ export type Hobby = { name: string; note: string };
 export const name = "Xingwei Chen";
 export const photo = me;
 
-// TODO: confirm interests.
-export const about = "Y3 Computer Science student at NTU, interested in applied AI and distributed systems.";
+export const about = "Hi! I'm a Y3 CS student at NTU, I'm interested in AI, distributed systems and solving problems.";
 
 export const links = [
   { label: "github", href: "https://github.com/cxingwei" },
