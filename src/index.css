@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* https://www.nordtheme.com/docs/colors-and-palettes ; #242933 is the common "nord0 darker" shade. */
+@theme {
+  --color-wall: #242933;
+  --color-night: #2e3440;
+  --color-nord1: #3b4252;
+  --color-nord3: #4c566a;
+  /* Lighter than Nord's #616e88 comment grey to pass WCAG AA (4.6:1) on night. */
+  --color-comment: #929eb3;
+  --color-snow: #d8dee9;
+  --color-snow-bright: #eceff4;
+  --color-frost: #88c0d0;
+  --color-blue: #81a1c1;
+  --color-purple: #b48ead;
+  --color-green: #a3be8c;
+  --font-mono: "Fira Code Variable", ui-monospace, monospace;
+}
+
+@keyframes enter { from { opacity: 0; transform: translateY(4px); } }
+
+.page { animation: enter 0.25s ease-out; }
+
+@media (prefers-reduced-motion: reduce) {
+  .page { animation: none; }
+}
